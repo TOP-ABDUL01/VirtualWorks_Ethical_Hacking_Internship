@@ -38,13 +38,13 @@ Set up a safe environment for practicing cybersecurity concepts. The portfolio f
 
 ## Evidence (Screenshots)
 
-- `screenshots/01_virtualization_checked.PNG`
-- `screenshots/02_VirtualBox_version.PNG`
-- `screenshots/03_kali_linux_SHA256_checksum.PNG`
-- `screenshots/04_vm_settings.PNG`
-- `screenshots/05_vm_system_updated.PNG`
-- `screenshots/06_vm_network_settings.PNG`
-- `screenshots/07_vm_snapshot.PNG`
+- [`01_virtualization_checked.PNG`](screenshots/)
+- [`02_VirtualBox_version.PNG`](screenshots/)
+- [`03_kali_linux_SHA256_checksum.PNG`](screenshots/)
+- [`04_vm_settings.PNG`](screenshots/)
+- [`05_vm_system_updated.PNG`](screenshots/)
+- [`06_vm_network_settings.PNG`](screenshots/)
+- [`07_vm_snapshot.PNG`](screenshots/)
 
 ## References
 
