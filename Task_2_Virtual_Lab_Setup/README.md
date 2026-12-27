@@ -7,7 +7,7 @@
 - **Task:** 02
 - **Topic:** Virtual Lab Setup 
 - **Status:** Completed
-- **Date:** 26-12-2026
+- **Date:** 27-12-2026
 
 ## Objective
 
@@ -19,7 +19,7 @@ Set up a safe environment for practicing cybersecurity concepts. The portfolio f
 | --- | --- | --- |
 | Host operating system | *Windows 10* | Runs the virtualization software |
 | Hypervisor | *VirtualBox Version 7.2.22* | Hosts virtual machines |
-| Guest operating system(s) | *Kali Linux Version 2026.4* | Controlled practice environment |
+| Guest operating system | *Kali Linux Version 2026.4* | Controlled practice environment |
 | Network mode | *NAT* | Keeps lab traffic within the intended boundary |
 | Snapshots/backups | *clean install* | Supports safe recovery |
 
@@ -50,7 +50,7 @@ Set up a safe environment for practicing cybersecurity concepts. The portfolio f
 
 - [VirtualBox documentation](https://www.virtualbox.org/manual/)
 - [Build the Ultimate Ethical Hacking Lab in 30 Minutes](https://youtu.be/fAwJgwIuFHI?si=ufjxPSXi9BWUWJvb)
-- [Kali](https://www.kali.org/)
+- [Get Kali](https://www.kali.org/)
 - VirtualWorks student workspace instructions for Task 2
 
 ## Completion Checklist
