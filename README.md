@@ -29,11 +29,11 @@ The following five tasks form the internship project catalogue supplied.
 
 | Task | Project | Objective | Portfolio check | Progress |
 | --- | --- | --- | --- | --- |
-| **1** | Cybersecurity Fundamentals | Understand core cybersecurity and ethical hacking principles. | Scope and permission | [X] Documented |
-| **2** | Virtual Lab Setup | Set up a safe environment for cybersecurity practice. | Isolated lab configuration | [X] Documented |
-| **3** | Networking & Reconnaissance | Learn IP addresses, DNS, ports, and protocols. | Controlled reconnaissance | [ ] Not yet documented |
-| **4** | Penetration Testing Simulation | Perform a controlled penetration testing scenario in a safe lab. | Simulation findings | [ ] Not yet documented |
-| **5** | OSINT Investigation | Collect publicly available information about a target responsibly. | Public-source privacy | [ ] Not yet documented |
+| **1** | Cybersecurity Fundamentals | Understand core cybersecurity and ethical hacking principles. | Scope and permission | ✅ Documented |
+| **2** | Virtual Lab Setup | Set up a safe environment for cybersecurity practice. | Isolated lab configuration | ✅ Documented |
+| **3** | Networking & Reconnaissance | Learn IP addresses, DNS, ports, and protocols. | Controlled reconnaissance | ⬜ Not yet documented |
+| **4** | Penetration Testing Simulation | Perform a controlled penetration testing scenario in a safe lab. | Simulation findings | ⬜ Not yet documented |
+| **5** | OSINT Investigation | Collect publicly available information about a target responsibly. | Public-source privacy | ⬜ Not yet documented |
 
 ## Planned Repository Structure
 
@@ -80,11 +80,11 @@ Each task should have its own README.md containing:
 
 ## Progress
 
-- [X] Task 1: Cybersecurity Fundamentals 
-- [ ] Task 2: Virtual Lab Setup 
-- [ ] Task 3: Networking & Reconnaissance 
-- [ ] Task 4: Penetration Testing Simulation 
-- [ ] Task 5: OSINT Investigation 
+- [X] Task 1: [Cybersecurity Fundamentals](Task_1_Cybersecurity_Fundamentals/)
+- [X] Task 2: [Virtual Lab Setup](Task_2_Virtual_Lab_Setup/)
+- [ ] Task 3: Networking & Reconnaissance
+- [ ] Task 4: Penetration Testing Simulation
+- [ ] Task 5: OSINT Investigation
 
 ## ⚠️ Disclaimer
 
