@@ -31,7 +31,7 @@ The following five tasks form the internship project catalogue supplied.
 | --- | --- | --- | --- | --- |
 | **1** | Cybersecurity Fundamentals | Understand core cybersecurity and ethical hacking principles. | Scope and permission | ✅ Documented |
 | **2** | Virtual Lab Setup | Set up a safe environment for cybersecurity practice. | Isolated lab configuration | ✅ Documented |
-| **3** | Networking & Reconnaissance | Learn IP addresses, DNS, ports, and protocols. | Controlled reconnaissance | ⬜ Not yet documented |
+| **3** | Networking & Reconnaissance | Learn IP addresses, DNS, ports, and protocols. | Controlled reconnaissance | ✅ Documented |
 | **4** | Penetration Testing Simulation | Perform a controlled penetration testing scenario in a safe lab. | Simulation findings | ⬜ Not yet documented |
 | **5** | OSINT Investigation | Collect publicly available information about a target responsibly. | Public-source privacy | ⬜ Not yet documented |
 
@@ -42,17 +42,32 @@ VirtualWorks-Ethical-Hacking-Internship/
 ├── README.md
 │
 ├── Task_1_Cybersecurity_Fundamentals/
-│   ├── README.md
-│   └── Cybersecurity Fundamentals.docx
+│   ├── Cybersecurity Fundamentals.docx
+│   └── README.md
 │
 ├── Task_2_Virtual_Lab_Setup/
-│   ├── README.md
+│   ├── screenshots/
+│   │   ├── 01_virtualization_checked.PNG
+│   │   ├── 02_VirtualBox_version.PNG
+│   │   ├── 03_kali_linux_SHA256_checksum.PNG
+│   │   ├── 04_vm_settings.PNG
+│   │   ├── 05_vm_system_updated.PNG
+│   │   ├── 06_vm_network_settings.PNG
+│   │   └── 07_vm_snapshot.PNG
 │   ├── lab_setup_record.docx
-│   └── screenshots/
+│   └── README.md
 │
 ├── Task_3_Networking_and_Reconnaissance/
-│   ├── README.md
-│   └── Networking and Reconnaissance.docx 
+│   ├── screenshots/
+│   │   ├── command_1_ip_a.PNG
+│   │   ├── command_2_ping.PNG
+│   │   ├── command_3_traceroute.PNG
+│   │   ├── command_4_dig.PNG
+│   │   ├── command_5_whois.PNG
+│   │   └── command_6_nmap.PNG
+│   ├── networking_and_recon_worksheet.docx
+│   ├── README.md 
+│   └── scope_and_permission_form.docx
 │
 ├── Task_4_Penetration_Testing_Simulation/
 │   ├── README.md
@@ -66,7 +81,7 @@ VirtualWorks-Ethical-Hacking-Internship/
 
 ## GitHub Documentation Plan
 
-Each task should have its own README.md containing:
+Each task has its own README.md, containing:
 
 - Objective: What the task aims to achieve.
 - Concepts Covered: Relevant cybersecurity principles.
@@ -82,7 +97,7 @@ Each task should have its own README.md containing:
 
 - [X] Task 1: [Cybersecurity Fundamentals](Task_1_Cybersecurity_Fundamentals/)
 - [X] Task 2: [Virtual Lab Setup](Task_2_Virtual_Lab_Setup/)
-- [ ] Task 3: Networking & Reconnaissance
+- [X] Task 3: [Networking & Reconnaissance](Task_3_Networking_and_Reconnaissance/)
 - [ ] Task 4: Penetration Testing Simulation
 - [ ] Task 5: OSINT Investigation
 
